@@ -1,0 +1,1302 @@
+rule_id,company_id,year,field,issue,severity,table
+DQ-07,ABB,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,ADANIENSOL,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,ADANIENT,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,ADANIGREEN,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,ADANIPORTS,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,ADANIPORTS,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,ADANIPOWER,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,AMBUJACEM,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,APOLLOHOSP,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,ASIANPAINT,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,ATGL,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,BAJAJ-AUTO,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,AXISBANK,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,BAJAJFINSV,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,BAJAJHLDNG,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,BAJFINANCE,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,BANKBARODA,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,BHARTIARTL,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,BEL,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,BHEL,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,BOSCHLTD,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,BPCL,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,BRITANNIA,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,CANBK,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,CHOLAFIN,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,CIPLA,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,COALINDIA,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,DABUR,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,DIVISLAB,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,DLF,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,DMART,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,DRREDDY,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,EICHERMOT,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,GAIL,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,GODREJCP,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,GRASIM,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,HAL,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,HAVELLS,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,HCLTECH,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,HDFCBANK,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,HDFCLIFE,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,HEROMOTOCO,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,HINDALCO,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,HINDUNILVR,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,ICICIBANK,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,ICICIGI,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,ICICIPRULI,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,INDUSINDBK,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,INFY,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,IOC,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,IRCTC,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,IRFC,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,ITC,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,JINDALSTEL,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,JIOFIN,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,JSWENERGY,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,JSWSTEEL,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,KOTAKBANK,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,LICI,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,LODHA,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,LT,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,LTIM,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,M&M,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,MARUTI,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,MOTHERSON,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,NAUKRI,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,NESTLEIND,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,NHPC,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,NTPC,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,ONGC,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,PFC,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,PIDILITIND,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,PNB,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,POWERGRID,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,RECLTD,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,RELIANCE,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,SBILIFE,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,SBIN,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,SHREECEM,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,SHRIRAMFIN,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,SUNPHARMA,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,TATACONSUM,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,TATAMOTORS,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,TATAPOWER,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,TATASTEEL,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,TCS,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,TECHM,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,TITAN,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,TORNTPHARM,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,TRENT,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,TVSMOTOR,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,ULTRACEMCO,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,UNIONBANK,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,UNITDSPR,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,VBL,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,VEDL,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,WIPRO,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,ZOMATO,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,ZYDUSLIFE,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-07,INDIGO,TTM,year,"Non-fiscal-year period label (TTM) — not a parse error, excluded from annual time-series table",CRITICAL,profitandloss
+DQ-03,ULTRACEMCO,2013-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,ULTRACEMCO,2014-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,ULTRACEMCO,2015-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,ULTRACEMCO,2016-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,ULTRACEMCO,2017-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,ULTRACEMCO,2018-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,ULTRACEMCO,2019-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,ULTRACEMCO,2020-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,ULTRACEMCO,2021-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,ULTRACEMCO,2022-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,ULTRACEMCO,2023-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,ULTRACEMCO,2024-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,UNIONBANK,2013-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,UNIONBANK,2014-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,UNIONBANK,2015-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,UNIONBANK,2016-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,UNIONBANK,2017-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,UNIONBANK,2018-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,UNIONBANK,2019-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,UNIONBANK,2020-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,UNIONBANK,2021-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,UNIONBANK,2022-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,UNIONBANK,2023-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,UNIONBANK,2024-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,UNITDSPR,2013-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,UNITDSPR,2014-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,UNITDSPR,2015-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,UNITDSPR,2016-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,UNITDSPR,2017-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,UNITDSPR,2018-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,UNITDSPR,2019-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,UNITDSPR,2020-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,UNITDSPR,2021-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,UNITDSPR,2022-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,UNITDSPR,2023-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,UNITDSPR,2024-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,VBL,2012-12,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,VBL,2013-12,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,VBL,2014-12,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,VBL,2015-12,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,VBL,2016-12,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,VBL,2017-12,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,VBL,2018-12,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,VBL,2019-12,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,VBL,2020-12,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,VBL,2021-12,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,VBL,2022-12,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,VBL,2023-12,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,VEDL,2013-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,VEDL,2014-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,VEDL,2015-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,VEDL,2016-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,VEDL,2017-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,VEDL,2018-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,VEDL,2019-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,VEDL,2020-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,VEDL,2021-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,VEDL,2022-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,VEDL,2023-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,VEDL,2024-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,WIPRO,2013-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,WIPRO,2014-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,WIPRO,2015-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,WIPRO,2016-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,WIPRO,2017-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,WIPRO,2018-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,WIPRO,2019-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,WIPRO,2020-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,WIPRO,2021-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,WIPRO,2022-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,WIPRO,2023-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,WIPRO,2024-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,ZOMATO,2018-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,ZOMATO,2019-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,ZOMATO,2020-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,ZOMATO,2021-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,ZOMATO,2022-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,ZOMATO,2023-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,ZOMATO,2024-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,ZYDUSLIFE,2013-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,ZYDUSLIFE,2014-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,ZYDUSLIFE,2015-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,ZYDUSLIFE,2016-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,ZYDUSLIFE,2017-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,ZYDUSLIFE,2018-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,ZYDUSLIFE,2019-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,ZYDUSLIFE,2020-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,ZYDUSLIFE,2021-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,ZYDUSLIFE,2022-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,ZYDUSLIFE,2023-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-03,ZYDUSLIFE,2024-03,company_id,Orphan company_id in profitandloss — not present in companies.id; row rejected,CRITICAL,profitandloss
+DQ-02,ADANIPORTS,2013-03,"(company_id, year)",Duplicate annual record in profitandloss; keeping last occurrence,CRITICAL,profitandloss
+DQ-02,ADANIPORTS,2014-03,"(company_id, year)",Duplicate annual record in profitandloss; keeping last occurrence,CRITICAL,profitandloss
+DQ-02,ADANIPORTS,2015-03,"(company_id, year)",Duplicate annual record in profitandloss; keeping last occurrence,CRITICAL,profitandloss
+DQ-02,ADANIPORTS,2016-03,"(company_id, year)",Duplicate annual record in profitandloss; keeping last occurrence,CRITICAL,profitandloss
+DQ-02,ADANIPORTS,2017-03,"(company_id, year)",Duplicate annual record in profitandloss; keeping last occurrence,CRITICAL,profitandloss
+DQ-02,ADANIPORTS,2018-03,"(company_id, year)",Duplicate annual record in profitandloss; keeping last occurrence,CRITICAL,profitandloss
+DQ-02,ADANIPORTS,2019-03,"(company_id, year)",Duplicate annual record in profitandloss; keeping last occurrence,CRITICAL,profitandloss
+DQ-02,ADANIPORTS,2020-03,"(company_id, year)",Duplicate annual record in profitandloss; keeping last occurrence,CRITICAL,profitandloss
+DQ-02,ADANIPORTS,2021-03,"(company_id, year)",Duplicate annual record in profitandloss; keeping last occurrence,CRITICAL,profitandloss
+DQ-02,ADANIPORTS,2022-03,"(company_id, year)",Duplicate annual record in profitandloss; keeping last occurrence,CRITICAL,profitandloss
+DQ-02,ADANIPORTS,2023-03,"(company_id, year)",Duplicate annual record in profitandloss; keeping last occurrence,CRITICAL,profitandloss
+DQ-02,ADANIPORTS,2024-03,"(company_id, year)",Duplicate annual record in profitandloss; keeping last occurrence,CRITICAL,profitandloss
+DQ-02,ADANIPORTS,2013-03,"(company_id, year)",Duplicate annual record in profitandloss; keeping last occurrence,CRITICAL,profitandloss
+DQ-02,ADANIPORTS,2014-03,"(company_id, year)",Duplicate annual record in profitandloss; keeping last occurrence,CRITICAL,profitandloss
+DQ-02,ADANIPORTS,2015-03,"(company_id, year)",Duplicate annual record in profitandloss; keeping last occurrence,CRITICAL,profitandloss
+DQ-02,ADANIPORTS,2016-03,"(company_id, year)",Duplicate annual record in profitandloss; keeping last occurrence,CRITICAL,profitandloss
+DQ-02,ADANIPORTS,2017-03,"(company_id, year)",Duplicate annual record in profitandloss; keeping last occurrence,CRITICAL,profitandloss
+DQ-02,ADANIPORTS,2018-03,"(company_id, year)",Duplicate annual record in profitandloss; keeping last occurrence,CRITICAL,profitandloss
+DQ-02,ADANIPORTS,2019-03,"(company_id, year)",Duplicate annual record in profitandloss; keeping last occurrence,CRITICAL,profitandloss
+DQ-02,ADANIPORTS,2020-03,"(company_id, year)",Duplicate annual record in profitandloss; keeping last occurrence,CRITICAL,profitandloss
+DQ-02,ADANIPORTS,2021-03,"(company_id, year)",Duplicate annual record in profitandloss; keeping last occurrence,CRITICAL,profitandloss
+DQ-02,ADANIPORTS,2022-03,"(company_id, year)",Duplicate annual record in profitandloss; keeping last occurrence,CRITICAL,profitandloss
+DQ-02,ADANIPORTS,2023-03,"(company_id, year)",Duplicate annual record in profitandloss; keeping last occurrence,CRITICAL,profitandloss
+DQ-02,ADANIPORTS,2024-03,"(company_id, year)",Duplicate annual record in profitandloss; keeping last occurrence,CRITICAL,profitandloss
+DQ-05,ADANIENSOL,2024-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,AXISBANK,2013-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,AXISBANK,2014-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,AXISBANK,2015-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,AXISBANK,2016-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,AXISBANK,2017-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,AXISBANK,2018-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,AXISBANK,2019-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,AXISBANK,2020-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,AXISBANK,2021-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,AXISBANK,2022-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,AXISBANK,2023-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,AXISBANK,2024-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,BAJFINANCE,2015-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,BAJFINANCE,2016-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,BAJFINANCE,2017-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,BAJFINANCE,2018-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,BAJFINANCE,2019-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,BAJFINANCE,2020-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,BAJFINANCE,2021-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,BAJFINANCE,2022-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,BAJFINANCE,2023-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,BAJFINANCE,2024-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,BANKBARODA,2013-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,BANKBARODA,2014-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,BANKBARODA,2015-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,BANKBARODA,2016-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,BANKBARODA,2017-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,BANKBARODA,2018-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,BANKBARODA,2019-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,BANKBARODA,2020-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,BANKBARODA,2021-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,BANKBARODA,2022-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,BANKBARODA,2023-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,BANKBARODA,2024-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CANBK,2013-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CANBK,2014-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CANBK,2015-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CANBK,2016-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CANBK,2017-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CANBK,2018-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CANBK,2019-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CANBK,2020-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CANBK,2021-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CANBK,2022-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CANBK,2023-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CANBK,2024-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CHOLAFIN,2013-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CHOLAFIN,2014-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CHOLAFIN,2015-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CHOLAFIN,2016-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CHOLAFIN,2017-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CHOLAFIN,2018-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CHOLAFIN,2019-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CHOLAFIN,2020-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CHOLAFIN,2021-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CHOLAFIN,2022-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CHOLAFIN,2023-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CHOLAFIN,2024-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CIPLA,2013-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CIPLA,2014-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CIPLA,2015-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CIPLA,2016-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CIPLA,2017-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CIPLA,2018-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CIPLA,2019-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CIPLA,2020-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CIPLA,2021-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CIPLA,2022-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CIPLA,2023-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,CIPLA,2024-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,COALINDIA,2013-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,COALINDIA,2014-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,COALINDIA,2015-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,COALINDIA,2016-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,COALINDIA,2017-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,COALINDIA,2018-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,COALINDIA,2019-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,COALINDIA,2020-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,COALINDIA,2021-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,COALINDIA,2022-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,COALINDIA,2023-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,COALINDIA,2024-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HDFCBANK,2013-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HDFCBANK,2014-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HDFCBANK,2015-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HDFCBANK,2016-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HDFCBANK,2017-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HDFCBANK,2018-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HDFCBANK,2019-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HDFCBANK,2020-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HDFCBANK,2021-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HDFCBANK,2022-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HDFCBANK,2023-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HDFCBANK,2024-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HDFCLIFE,2013-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HDFCLIFE,2014-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HDFCLIFE,2015-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HDFCLIFE,2016-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HDFCLIFE,2017-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HDFCLIFE,2018-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HDFCLIFE,2019-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HDFCLIFE,2020-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HDFCLIFE,2021-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HDFCLIFE,2022-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HDFCLIFE,2023-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HDFCLIFE,2024-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HEROMOTOCO,2014-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HEROMOTOCO,2015-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HEROMOTOCO,2016-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HEROMOTOCO,2017-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HEROMOTOCO,2018-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HEROMOTOCO,2019-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HEROMOTOCO,2020-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HEROMOTOCO,2021-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HEROMOTOCO,2022-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HEROMOTOCO,2023-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HEROMOTOCO,2024-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HINDALCO,2013-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HINDALCO,2014-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HINDALCO,2015-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HINDALCO,2016-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HINDALCO,2017-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HINDALCO,2018-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HINDALCO,2019-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HINDALCO,2020-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HINDALCO,2021-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HINDALCO,2022-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HINDALCO,2023-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HINDALCO,2024-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HINDUNILVR,2013-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HINDUNILVR,2014-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HINDUNILVR,2015-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HINDUNILVR,2016-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HINDUNILVR,2017-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HINDUNILVR,2018-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HINDUNILVR,2019-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HINDUNILVR,2020-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HINDUNILVR,2021-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HINDUNILVR,2022-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HINDUNILVR,2023-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,HINDUNILVR,2024-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIBANK,2013-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIBANK,2014-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIBANK,2015-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIBANK,2016-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIBANK,2017-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIBANK,2018-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIBANK,2019-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIBANK,2020-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIBANK,2021-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIBANK,2022-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIBANK,2023-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIBANK,2024-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIGI,2013-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIGI,2014-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIGI,2015-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIGI,2016-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIGI,2017-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIGI,2018-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIGI,2019-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIGI,2020-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIGI,2021-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIGI,2022-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIGI,2023-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIGI,2024-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIPRULI,2013-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIPRULI,2014-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIPRULI,2015-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIPRULI,2016-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIPRULI,2017-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIPRULI,2018-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIPRULI,2019-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIPRULI,2020-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIPRULI,2021-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIPRULI,2022-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIPRULI,2023-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,ICICIPRULI,2024-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,INDUSINDBK,2013-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,INDUSINDBK,2014-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,INDUSINDBK,2015-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,INDUSINDBK,2016-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,INDUSINDBK,2017-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,INDUSINDBK,2018-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,INDUSINDBK,2019-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,INDUSINDBK,2020-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,INDUSINDBK,2021-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,INDUSINDBK,2022-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,INDUSINDBK,2023-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,INDUSINDBK,2024-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,JIOFIN,2023-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,KOTAKBANK,2013-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,KOTAKBANK,2014-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,KOTAKBANK,2015-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,KOTAKBANK,2016-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,KOTAKBANK,2017-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,KOTAKBANK,2018-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,KOTAKBANK,2019-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,KOTAKBANK,2020-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,KOTAKBANK,2021-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,KOTAKBANK,2022-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,KOTAKBANK,2023-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,KOTAKBANK,2024-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,SUNPHARMA,2024-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,INDIGO,2013-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,INDIGO,2014-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,INDIGO,2015-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,INDIGO,2016-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,INDIGO,2017-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,INDIGO,2018-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,INDIGO,2019-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,INDIGO,2020-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,INDIGO,2021-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,INDIGO,2022-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,INDIGO,2023-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-05,INDIGO,2024-03,opm_percentage,Source opm_percentage diverges from computed OPM by >=1.0pp,WARNING,profitandloss
+DQ-06,ADANIENSOL,2014-03,sales,Non-bank company with sales <= 0; excluded from growth CAGR,WARNING,profitandloss
+DQ-11,ADANIENT,2014-03,tax_percentage,"tax_percentage -64.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,ADANIGREEN,2017-03,tax_percentage,"tax_percentage -75.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,ADANIGREEN,2018-03,tax_percentage,"tax_percentage -35.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,ADANIGREEN,2019-03,tax_percentage,"tax_percentage -19.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,ADANIPOWER,2014-03,tax_percentage,"tax_percentage -79.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,ADANIPOWER,2016-03,tax_percentage,"tax_percentage -47.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,ADANIPOWER,2017-03,tax_percentage,"tax_percentage -1.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,ADANIPOWER,2023-03,tax_percentage,"tax_percentage -40.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,AMBUJACEM,2018-12,tax_percentage,"tax_percentage -2.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,APOLLOHOSP,2018-03,tax_percentage,"tax_percentage 65.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,AXISBANK,2018-03,tax_percentage,"tax_percentage -99.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,AXISBANK,2020-03,tax_percentage,"tax_percentage 67.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,BANKBARODA,2016-03,tax_percentage,"tax_percentage -19.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,BANKBARODA,2018-03,tax_percentage,"tax_percentage -9.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,BANKBARODA,2020-03,tax_percentage,"tax_percentage -99.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,BANKBARODA,2021-03,tax_percentage,"tax_percentage 77.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,BHARTIARTL,2014-03,tax_percentage,"tax_percentage 62.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,BHARTIARTL,2019-03,tax_percentage,"tax_percentage -99.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,BHARTIARTL,2020-03,tax_percentage,"tax_percentage -28.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,BHARTIARTL,2021-03,tax_percentage,"tax_percentage 99.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,BHEL,2016-03,tax_percentage,"tax_percentage -39.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,BHEL,2018-03,tax_percentage,"tax_percentage 64.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,BHEL,2020-03,tax_percentage,"tax_percentage 99.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,BHEL,2021-03,tax_percentage,"tax_percentage -25.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,BHEL,2024-03,tax_percentage,"tax_percentage -16.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,CANBK,2016-03,tax_percentage,"tax_percentage -13.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,CANBK,2018-03,tax_percentage,"tax_percentage -36.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,CANBK,2019-03,tax_percentage,"tax_percentage -99.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,DLF,2014-03,tax_percentage,"tax_percentage -16.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,DLF,2020-03,tax_percentage,"tax_percentage 99.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,DRREDDY,2020-03,tax_percentage,"tax_percentage -7.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,GODREJCP,2019-03,tax_percentage,"tax_percentage -12.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,GODREJCP,2024-03,tax_percentage,"tax_percentage 99.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,GRASIM,2020-03,tax_percentage,"tax_percentage -1.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,HDFCLIFE,2024-03,tax_percentage,"tax_percentage -61.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,HINDALCO,2015-03,tax_percentage,"tax_percentage 75.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,HINDALCO,2016-03,tax_percentage,"tax_percentage 99.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,IOC,2020-03,tax_percentage,"tax_percentage -74.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,IRFC,2013-03,tax_percentage,"tax_percentage 64.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,JINDALSTEL,2015-03,tax_percentage,"tax_percentage -6.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,JINDALSTEL,2016-03,tax_percentage,"tax_percentage -22.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,JINDALSTEL,2017-03,tax_percentage,"tax_percentage -17.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,JINDALSTEL,2018-03,tax_percentage,"tax_percentage -13.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,JINDALSTEL,2019-03,tax_percentage,"tax_percentage -14.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,JSWENERGY,2018-03,tax_percentage,"tax_percentage 75.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,JSWSTEEL,2014-03,tax_percentage,"tax_percentage 70.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,JSWSTEEL,2016-03,tax_percentage,"tax_percentage -80.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,JSWSTEEL,2020-03,tax_percentage,"tax_percentage -30.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,LICI,2019-03,tax_percentage,"tax_percentage 68.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,LICI,2020-03,tax_percentage,"tax_percentage 80.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,LICI,2021-03,tax_percentage,"tax_percentage 76.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,LICI,2022-03,tax_percentage,"tax_percentage 66.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,LODHA,2021-03,tax_percentage,"tax_percentage -44.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,LODHA,2023-03,tax_percentage,"tax_percentage -8.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,M&M,2020-03,tax_percentage,"tax_percentage 99.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,MOTHERSON,2020-03,tax_percentage,"tax_percentage -5.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,NAUKRI,2015-03,tax_percentage,"tax_percentage 99.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,NAUKRI,2017-03,tax_percentage,"tax_percentage 99.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,NAUKRI,2020-03,tax_percentage,"tax_percentage 95.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,NAUKRI,2023-03,tax_percentage,"tax_percentage 99.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,NHPC,2020-03,tax_percentage,"tax_percentage -2.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,NHPC,2022-03,tax_percentage,"tax_percentage -17.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,NTPC,2016-03,tax_percentage,"tax_percentage -2.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,NTPC,2019-03,tax_percentage,"tax_percentage -25.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,PNB,2016-03,tax_percentage,"tax_percentage -31.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,PNB,2018-03,tax_percentage,"tax_percentage -37.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,PNB,2019-03,tax_percentage,"tax_percentage -35.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,POWERGRID,2019-03,tax_percentage,"tax_percentage -10.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,SBIN,2017-03,tax_percentage,"tax_percentage 99.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,SBIN,2018-03,tax_percentage,"tax_percentage -66.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,SHREECEM,2015-06,tax_percentage,"tax_percentage -6.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,TATACONSUM,2016-03,tax_percentage,"tax_percentage 99.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,TATAMOTORS,2019-03,tax_percentage,"tax_percentage -8.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,TATAMOTORS,2024-03,tax_percentage,"tax_percentage -14.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,TATAPOWER,2013-03,tax_percentage,"tax_percentage 92.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,TATAPOWER,2014-03,tax_percentage,"tax_percentage 99.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,TATAPOWER,2015-03,tax_percentage,"tax_percentage 72.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,TATASTEEL,2013-03,tax_percentage,"tax_percentage 78.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,TATASTEEL,2015-03,tax_percentage,"tax_percentage 99.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,TATASTEEL,2016-03,tax_percentage,"tax_percentage 99.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,TATASTEEL,2017-03,tax_percentage,"tax_percentage 99.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,TATASTEEL,2020-03,tax_percentage,"tax_percentage -99.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,TATASTEEL,2024-03,tax_percentage,"tax_percentage 99.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,TRENT,2013-03,tax_percentage,"tax_percentage 99.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,TRENT,2014-03,tax_percentage,"tax_percentage 99.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,TRENT,2021-03,tax_percentage,"tax_percentage -12.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,TRENT,2022-03,tax_percentage,"tax_percentage 69.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,INDIGO,2019-03,tax_percentage,"tax_percentage -99.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,INDIGO,2020-03,tax_percentage,"tax_percentage -10.0 outside [0, 60] range",WARNING,profitandloss
+DQ-11,INDIGO,2024-03,tax_percentage,"tax_percentage -2.0 outside [0, 60] range",WARNING,profitandloss
+DQ-12,BHARTIARTL,2019-03,dividend_payout,"dividend_payout 244.0% > 200%, likely data entry error",WARNING,profitandloss
+DQ-12,BRITANNIA,2021-03,dividend_payout,"dividend_payout 204.0% > 200%, likely data entry error",WARNING,profitandloss
+DQ-12,M&M,2020-03,dividend_payout,"dividend_payout 205.0% > 200%, likely data entry error",WARNING,profitandloss
+DQ-12,SBIN,2017-03,dividend_payout,"dividend_payout 859.0% > 200%, likely data entry error",WARNING,profitandloss
+DQ-12,TATAPOWER,2015-03,dividend_payout,"dividend_payout 210.0% > 200%, likely data entry error",WARNING,profitandloss
+DQ-14,JSWENERGY,2018-03,eps,net_profit > 0 (85) but eps <= 0 (0.0),WARNING,profitandloss
+DQ-14,TATAPOWER,2013-03,eps,net_profit > 0 (123) but eps <= 0 (0.0),WARNING,profitandloss
+DQ-14,TATAPOWER,2014-03,eps,net_profit > 0 (12) but eps <= 0 (-1.0),WARNING,profitandloss
+DQ-03,ZYDUSLIFE,2013-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,ZYDUSLIFE,2014-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,ZYDUSLIFE,2015-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,ZYDUSLIFE,2016-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,ZYDUSLIFE,2017-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,ZYDUSLIFE,2018-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,ZYDUSLIFE,2019-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,ZYDUSLIFE,2020-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,ZYDUSLIFE,2021-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,ZYDUSLIFE,2022-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,ZYDUSLIFE,2023-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,ZYDUSLIFE,2024-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,ZYDUSLIFE,2024-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,ZOMATO,2018-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,ZOMATO,2019-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,ZOMATO,2020-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,ZOMATO,2021-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,ZOMATO,2022-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,ZOMATO,2023-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,ZOMATO,2024-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,ZOMATO,2024-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,WIPRO,2013-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,WIPRO,2014-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,WIPRO,2015-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,WIPRO,2016-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,WIPRO,2017-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,WIPRO,2018-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,WIPRO,2019-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,WIPRO,2020-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,WIPRO,2021-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,WIPRO,2022-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,WIPRO,2023-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,WIPRO,2024-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,WIPRO,2024-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,VEDL,2013-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,VEDL,2014-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,VEDL,2015-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,VEDL,2016-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,VEDL,2017-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,VEDL,2018-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,VEDL,2019-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,VEDL,2020-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,VEDL,2021-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,VEDL,2022-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,VEDL,2023-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,VEDL,2024-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,VEDL,2024-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,UNITDSPR,2013-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,UNITDSPR,2014-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,UNITDSPR,2015-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,UNITDSPR,2016-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,UNITDSPR,2017-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,UNITDSPR,2018-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,UNITDSPR,2019-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,UNITDSPR,2020-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,UNITDSPR,2021-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,UNITDSPR,2022-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,UNITDSPR,2023-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,UNITDSPR,2024-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,UNITDSPR,2024-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,UNIONBANK,2013-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,UNIONBANK,2014-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,UNIONBANK,2015-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,UNIONBANK,2016-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,UNIONBANK,2017-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,UNIONBANK,2018-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,UNIONBANK,2019-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,UNIONBANK,2020-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,UNIONBANK,2021-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,UNIONBANK,2022-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,UNIONBANK,2023-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,UNIONBANK,2024-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,ULTRACEMCO,2013-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,ULTRACEMCO,2014-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,ULTRACEMCO,2015-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,ULTRACEMCO,2016-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,ULTRACEMCO,2017-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,ULTRACEMCO,2018-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,ULTRACEMCO,2019-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,ULTRACEMCO,2020-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,ULTRACEMCO,2021-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,ULTRACEMCO,2022-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,ULTRACEMCO,2023-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,ULTRACEMCO,2024-03,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-03,ULTRACEMCO,2024-09,company_id,Orphan company_id in balancesheet — not present in companies.id; row rejected,CRITICAL,balancesheet
+DQ-02,ASIANPAINT,2013-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,ASIANPAINT,2014-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,ASIANPAINT,2015-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,ASIANPAINT,2016-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,ASIANPAINT,2017-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,ASIANPAINT,2018-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,ASIANPAINT,2019-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,ASIANPAINT,2020-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,ASIANPAINT,2021-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,ASIANPAINT,2022-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,ASIANPAINT,2023-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,ASIANPAINT,2024-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,ASIANPAINT,2024-09,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,ASIANPAINT,2013-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,ASIANPAINT,2014-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,ASIANPAINT,2015-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,ASIANPAINT,2016-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,ASIANPAINT,2017-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,ASIANPAINT,2018-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,ASIANPAINT,2019-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,ASIANPAINT,2020-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,ASIANPAINT,2021-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,ASIANPAINT,2022-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,ASIANPAINT,2023-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,ASIANPAINT,2024-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,ASIANPAINT,2024-09,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2013-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2014-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2015-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2016-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2017-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2018-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2019-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2020-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2021-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2022-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2023-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2024-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2013-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2014-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2015-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2016-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2017-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2018-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2019-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2020-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2021-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2022-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2023-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2024-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2013-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2014-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2015-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2016-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2017-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2018-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2019-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2020-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2021-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2022-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2023-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2024-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2013-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2014-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2015-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2016-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2017-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2018-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2019-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2020-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2021-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2022-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2023-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2024-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2013-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2014-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2015-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2016-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2017-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2018-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2019-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2020-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2021-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2022-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2023-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,PNB,2024-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,POWERGRID,2013-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,POWERGRID,2014-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,POWERGRID,2015-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,POWERGRID,2016-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,POWERGRID,2017-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,POWERGRID,2018-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,POWERGRID,2019-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,POWERGRID,2020-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,POWERGRID,2021-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,POWERGRID,2022-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,POWERGRID,2023-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,POWERGRID,2024-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,POWERGRID,2024-09,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,POWERGRID,2013-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,POWERGRID,2014-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,POWERGRID,2015-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,POWERGRID,2016-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,POWERGRID,2017-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,POWERGRID,2018-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,POWERGRID,2019-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,POWERGRID,2020-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,POWERGRID,2021-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,POWERGRID,2022-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,POWERGRID,2023-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,POWERGRID,2024-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,POWERGRID,2024-09,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,TECHM,2013-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,TECHM,2014-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,TECHM,2015-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,TECHM,2016-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,TECHM,2017-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,TECHM,2018-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,TECHM,2019-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,TECHM,2020-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,TECHM,2021-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,TECHM,2022-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,TECHM,2023-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,TECHM,2024-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,TECHM,2024-09,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,TECHM,2013-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,TECHM,2014-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,TECHM,2015-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,TECHM,2016-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,TECHM,2017-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,TECHM,2018-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,TECHM,2019-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,TECHM,2020-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,TECHM,2021-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,TECHM,2022-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,TECHM,2023-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,TECHM,2024-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-02,TECHM,2024-09,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
+DQ-15,,,total_assets/total_liabilities,1140 of 1140 rows balance exactly (informational only),INFO,balancesheet
+DQ-03,AGTL,2018-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,AGTL,2019-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,AGTL,2020-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,AGTL,2021-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,AGTL,2022-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,AGTL,2023-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,AGTL,2024-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,ULTRACEMCO,2013-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,ULTRACEMCO,2014-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,ULTRACEMCO,2015-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,ULTRACEMCO,2016-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,ULTRACEMCO,2017-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,ULTRACEMCO,2018-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,ULTRACEMCO,2019-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,ULTRACEMCO,2020-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,ULTRACEMCO,2021-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,ULTRACEMCO,2022-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,ULTRACEMCO,2023-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,ULTRACEMCO,2024-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,UNIONBANK,2013-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,UNIONBANK,2014-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,UNIONBANK,2015-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,UNIONBANK,2016-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,UNIONBANK,2017-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,UNIONBANK,2018-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,UNIONBANK,2019-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,UNIONBANK,2020-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,UNIONBANK,2021-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,UNIONBANK,2022-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,UNIONBANK,2023-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,UNIONBANK,2024-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,UNITDSPR,2013-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,UNITDSPR,2014-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,UNITDSPR,2015-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,UNITDSPR,2016-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,UNITDSPR,2017-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,UNITDSPR,2018-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,UNITDSPR,2019-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,UNITDSPR,2020-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,UNITDSPR,2021-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,UNITDSPR,2022-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,UNITDSPR,2023-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,UNITDSPR,2024-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,VBL,2012-12,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,VBL,2013-12,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,VBL,2014-12,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,VBL,2015-12,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,VBL,2016-12,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,VBL,2017-12,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,VBL,2018-12,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,VBL,2019-12,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,VBL,2020-12,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,VBL,2021-12,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,VBL,2022-12,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,VBL,2023-12,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,VEDL,2013-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,VEDL,2014-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,VEDL,2015-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,VEDL,2016-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,VEDL,2017-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,VEDL,2018-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,VEDL,2019-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,VEDL,2020-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,VEDL,2021-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,VEDL,2022-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,VEDL,2023-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,VEDL,2024-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,WIPRO,2013-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,WIPRO,2014-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,WIPRO,2015-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,WIPRO,2016-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,WIPRO,2017-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,WIPRO,2018-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,WIPRO,2019-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,WIPRO,2020-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,WIPRO,2021-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,WIPRO,2022-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,WIPRO,2023-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,WIPRO,2024-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,ZOMATO,2020-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,ZOMATO,2021-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,ZOMATO,2022-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,ZOMATO,2023-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,ZOMATO,2024-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,ZYDUSLIFE,2013-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,ZYDUSLIFE,2014-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,ZYDUSLIFE,2015-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,ZYDUSLIFE,2016-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,ZYDUSLIFE,2017-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,ZYDUSLIFE,2018-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,ZYDUSLIFE,2019-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,ZYDUSLIFE,2020-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,ZYDUSLIFE,2021-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,ZYDUSLIFE,2022-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,ZYDUSLIFE,2023-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-03,ZYDUSLIFE,2024-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
+DQ-02,TCS,2026-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,TCS,2026-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,TCS,2026-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,TCS,2026-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,TCS,2026-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,TCS,2026-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,TCS,2026-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,TCS,2026-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,TCS,2026-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,TCS,2026-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,TCS,2026-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,TCS,2026-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,ABB,2014-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,ABB,2015-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,ABB,2016-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,ABB,2017-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,ABB,2018-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,ABB,2019-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,ABB,2020-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,ABB,2021-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,ABB,2022-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,ABB,2023-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,ABB,2024-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,ABB,2014-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,ABB,2015-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,ABB,2016-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,ABB,2017-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,ABB,2018-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,ABB,2019-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,ABB,2020-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,ABB,2021-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,ABB,2022-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,ABB,2023-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,ABB,2024-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,BAJAJ-AUTO,2013-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,BAJAJ-AUTO,2014-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,BAJAJ-AUTO,2015-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,BAJAJ-AUTO,2016-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,BAJAJ-AUTO,2017-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,BAJAJ-AUTO,2018-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,BAJAJ-AUTO,2019-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,BAJAJ-AUTO,2020-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,BAJAJ-AUTO,2021-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,BAJAJ-AUTO,2022-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,BAJAJ-AUTO,2023-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,BAJAJ-AUTO,2024-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,BAJAJ-AUTO,2013-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,BAJAJ-AUTO,2014-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,BAJAJ-AUTO,2015-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,BAJAJ-AUTO,2016-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,BAJAJ-AUTO,2017-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,BAJAJ-AUTO,2018-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,BAJAJ-AUTO,2019-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,BAJAJ-AUTO,2020-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,BAJAJ-AUTO,2021-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,BAJAJ-AUTO,2022-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,BAJAJ-AUTO,2023-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-02,BAJAJ-AUTO,2024-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
+DQ-09,TVSMOTOR,2022-03,net_cash_flow,net_cash_flow does not match CFO+CFI+CFF within Rs 10 Cr tolerance; recomputed from components,WARNING,cashflow
+DQ-16,JIOFIN,,profitandloss.year_coverage,Only 2 year(s) of profitandloss history (< 5yr minimum); excluded from CAGR if < 3yr,WARNING,profitandloss+balancesheet+cashflow
+DQ-16,JIOFIN,,balancesheet.year_coverage,Only 3 year(s) of balancesheet history (< 5yr minimum); excluded from CAGR if < 3yr,WARNING,profitandloss+balancesheet+cashflow
+DQ-16,SBIN,,balancesheet.year_coverage,Only 0 year(s) of balancesheet history (< 5yr minimum); excluded from CAGR if < 3yr,WARNING,profitandloss+balancesheet+cashflow
+DQ-16,JIOFIN,,cashflow.year_coverage,Only 2 year(s) of cashflow history (< 5yr minimum); excluded from CAGR if < 3yr,WARNING,profitandloss+balancesheet+cashflow
+DQ-16,ATGL,,cashflow.year_coverage,Only 0 year(s) of cashflow history (< 5yr minimum); excluded from CAGR if < 3yr,WARNING,profitandloss+balancesheet+cashflow
+DQ-03,WIPRO,,company_id,Orphan company_id in analysis — not present in companies.id; row rejected,CRITICAL,analysis
+DQ-03,WIPRO,,company_id,Orphan company_id in analysis — not present in companies.id; row rejected,CRITICAL,analysis
+DQ-03,WIPRO,,company_id,Orphan company_id in analysis — not present in companies.id; row rejected,CRITICAL,analysis
+DQ-03,WIPRO,,company_id,Orphan company_id in analysis — not present in companies.id; row rejected,CRITICAL,analysis
+DQ-03,WIPRO,,company_id,Orphan company_id in prosandcons — not present in companies.id; row rejected,CRITICAL,prosandcons
+DQ-03,WIPRO,,company_id,Orphan company_id in prosandcons — not present in companies.id; row rejected,CRITICAL,prosandcons
+DQ-03,ULTRACEMCO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ULTRACEMCO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ULTRACEMCO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ULTRACEMCO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ULTRACEMCO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ULTRACEMCO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ULTRACEMCO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ULTRACEMCO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ULTRACEMCO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ULTRACEMCO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ULTRACEMCO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ULTRACEMCO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ULTRACEMCO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ULTRACEMCO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ULTRACEMCO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ULTRACEMCO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,UNIONBANK,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,UNIONBANK,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,UNIONBANK,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,UNIONBANK,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,UNIONBANK,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,UNIONBANK,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,UNIONBANK,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,UNIONBANK,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,UNIONBANK,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,UNIONBANK,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,UNIONBANK,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,UNIONBANK,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,UNIONBANK,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,UNIONBANK,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,UNIONBANK,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,UNIONBANK,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,UNITDSPR,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,UNITDSPR,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,UNITDSPR,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,UNITDSPR,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,UNITDSPR,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,UNITDSPR,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,UNITDSPR,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,UNITDSPR,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,UNITDSPR,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,UNITDSPR,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,UNITDSPR,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,UNITDSPR,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,UNITDSPR,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,UNITDSPR,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,UNITDSPR,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,UNITDSPR,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,VBL,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,VBL,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,VBL,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,VBL,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,VBL,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,VBL,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,VBL,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,VBL,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,VBL,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,VBL,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,VBL,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,VBL,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,VBL,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,VBL,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,VBL,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,VBL,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,VEDL,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,VEDL,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,VEDL,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,VEDL,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,VEDL,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,VEDL,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,VEDL,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,VEDL,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,VEDL,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,VEDL,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,VEDL,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,VEDL,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,VEDL,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,VEDL,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,VEDL,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,VEDL,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,WIPRO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,WIPRO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,WIPRO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,WIPRO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,WIPRO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,WIPRO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,WIPRO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,WIPRO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,WIPRO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,WIPRO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,WIPRO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,WIPRO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,WIPRO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,WIPRO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,WIPRO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,WIPRO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ZOMATO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ZOMATO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ZOMATO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ZOMATO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ZOMATO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ZOMATO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ZOMATO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ZOMATO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ZOMATO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ZOMATO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ZOMATO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ZOMATO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ZOMATO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ZOMATO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ZOMATO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ZOMATO,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ZYDUSLIFE,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ZYDUSLIFE,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ZYDUSLIFE,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ZYDUSLIFE,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ZYDUSLIFE,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ZYDUSLIFE,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ZYDUSLIFE,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ZYDUSLIFE,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ZYDUSLIFE,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ZYDUSLIFE,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ZYDUSLIFE,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ZYDUSLIFE,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ZYDUSLIFE,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ZYDUSLIFE,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ZYDUSLIFE,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-03,ZYDUSLIFE,,company_id,Orphan company_id in documents — not present in companies.id; row rejected,CRITICAL,documents
+DQ-02-EXT,HAL,2011-03,"['company_id', 'Year']","Duplicate ['company_id', 'Year'] in documents (extended DQ-02 dedup); keeping last occurrence",WARNING,documents
+DQ-02-EXT,HAL,2011-03,"['company_id', 'Year']","Duplicate ['company_id', 'Year'] in documents (extended DQ-02 dedup); keeping last occurrence",WARNING,documents
+DQ-13,PIDILITIND,2022,Annual_Report,URL check skipped - live_check disabled for this run,WARNING,documents
+DQ-13,GRASIM,2016,Annual_Report,URL check skipped - live_check disabled for this run,WARNING,documents
+DQ-13,ICICIGI,2021,Annual_Report,URL check skipped - live_check disabled for this run,WARNING,documents
+DQ-13,ICICIGI,2016,Annual_Report,URL check skipped - live_check disabled for this run,WARNING,documents
+DQ-13,MARUTI,2016,Annual_Report,URL check skipped - live_check disabled for this run,WARNING,documents
+DQ-13,CHOLAFIN,2014,Annual_Report,URL check skipped - live_check disabled for this run,WARNING,documents
+DQ-13,SBILIFE,2015,Annual_Report,URL check skipped - live_check disabled for this run,WARNING,documents
+DQ-13,AMBUJACEM,2016,Annual_Report,URL check skipped - live_check disabled for this run,WARNING,documents
+DQ-13,ADANIPORTS,2015,Annual_Report,URL check skipped - live_check disabled for this run,WARNING,documents
+DQ-13,IRCTC,2020,Annual_Report,URL check skipped - live_check disabled for this run,WARNING,documents
+DQ-13,BRITANNIA,2018,Annual_Report,URL check skipped - live_check disabled for this run,WARNING,documents
+DQ-13,HEROMOTOCO,2009,Annual_Report,URL check skipped - live_check disabled for this run,WARNING,documents
+DQ-13,ADANIGREEN,2018,Annual_Report,URL check skipped - live_check disabled for this run,WARNING,documents
+DQ-13,JINDALSTEL,2023,Annual_Report,URL check skipped - live_check disabled for this run,WARNING,documents
+DQ-13,HAVELLS,2013,Annual_Report,URL check skipped - live_check disabled for this run,WARNING,documents
+DQ-13,HDFCLIFE,2013,Annual_Report,URL check skipped - live_check disabled for this run,WARNING,documents
+DQ-13,KOTAKBANK,2011,Annual_Report,URL check skipped - live_check disabled for this run,WARNING,documents
+DQ-13,APOLLOHOSP,2018,Annual_Report,URL check skipped - live_check disabled for this run,WARNING,documents
+DQ-13,DRREDDY,2017,Annual_Report,URL check skipped - live_check disabled for this run,WARNING,documents
+DQ-13,TITAN,2018,Annual_Report,URL check skipped - live_check disabled for this run,WARNING,documents
+DQ-13,HDFCLIFE,2018,Annual_Report,URL check skipped - live_check disabled for this run,WARNING,documents
+DQ-13,RELIANCE,2022,Annual_Report,URL check skipped - live_check disabled for this run,WARNING,documents
+DQ-13,RECLTD,2024,Annual_Report,URL check skipped - live_check disabled for this run,WARNING,documents
+DQ-13,LICI,2022,Annual_Report,URL check skipped - live_check disabled for this run,WARNING,documents
+DQ-13,HINDUNILVR,2023,Annual_Report,URL check skipped - live_check disabled for this run,WARNING,documents
+DQ-03,ULTRACEMCO,2013-03-01 00:00:00,company_id,Orphan company_id in financial_ratios_reference — not present in companies.id; row rejected,CRITICAL,financial_ratios_reference
+DQ-03,ULTRACEMCO,2014-03-01 00:00:00,company_id,Orphan company_id in financial_ratios_reference — not present in companies.id; row rejected,CRITICAL,financial_ratios_reference
+DQ-03,ULTRACEMCO,2015-03-01 00:00:00,company_id,Orphan company_id in financial_ratios_reference — not present in companies.id; row rejected,CRITICAL,financial_ratios_reference
+DQ-03,ULTRACEMCO,2016-03-01 00:00:00,company_id,Orphan company_id in financial_ratios_reference — not present in companies.id; row rejected,CRITICAL,financial_ratios_reference
+DQ-03,ULTRACEMCO,2017-03-01 00:00:00,company_id,Orphan company_id in financial_ratios_reference — not present in companies.id; row rejected,CRITICAL,financial_ratios_reference
+DQ-03,ULTRACEMCO,2018-03-01 00:00:00,company_id,Orphan company_id in financial_ratios_reference — not present in companies.id; row rejected,CRITICAL,financial_ratios_reference
+DQ-03,ULTRACEMCO,2019-03-01 00:00:00,company_id,Orphan company_id in financial_ratios_reference — not present in companies.id; row rejected,CRITICAL,financial_ratios_reference
+DQ-03,ULTRACEMCO,2020-03-01 00:00:00,company_id,Orphan company_id in financial_ratios_reference — not present in companies.id; row rejected,CRITICAL,financial_ratios_reference
+DQ-03,ULTRACEMCO,2021-03-01 00:00:00,company_id,Orphan company_id in financial_ratios_reference — not present in companies.id; row rejected,CRITICAL,financial_ratios_reference
+DQ-03,ULTRACEMCO,2022-03-01 00:00:00,company_id,Orphan company_id in financial_ratios_reference — not present in companies.id; row rejected,CRITICAL,financial_ratios_reference
+DQ-03,ULTRACEMCO,2023-03-01 00:00:00,company_id,Orphan company_id in financial_ratios_reference — not present in companies.id; row rejected,CRITICAL,financial_ratios_reference
+DQ-03,ULTRACEMCO,2024-03-01 00:00:00,company_id,Orphan company_id in financial_ratios_reference — not present in companies.id; row rejected,CRITICAL,financial_ratios_reference
+DQ-03,UNIONBANK,2013-03-01 00:00:00,company_id,Orphan company_id in financial_ratios_reference — not present in companies.id; row rejected,CRITICAL,financial_ratios_reference
+DQ-03,UNIONBANK,2014-03-01 00:00:00,company_id,Orphan company_id in financial_ratios_reference — not present in companies.id; row rejected,CRITICAL,financial_ratios_reference
+DQ-03,UNIONBANK,2015-03-01 00:00:00,company_id,Orphan company_id in financial_ratios_reference — not present in companies.id; row rejected,CRITICAL,financial_ratios_reference
+DQ-03,UNIONBANK,2016-03-01 00:00:00,company_id,Orphan company_id in financial_ratios_reference — not present in companies.id; row rejected,CRITICAL,financial_ratios_reference
+DQ-03,UNIONBANK,2017-03-01 00:00:00,company_id,Orphan company_id in financial_ratios_reference — not present in companies.id; row rejected,CRITICAL,financial_ratios_reference
+DQ-03,UNIONBANK,2018-03-01 00:00:00,company_id,Orphan company_id in financial_ratios_reference — not present in companies.id; row rejected,CRITICAL,financial_ratios_reference
+DQ-03,UNIONBANK,2019-03-01 00:00:00,company_id,Orphan company_id in financial_ratios_reference — not present in companies.id; row rejected,CRITICAL,financial_ratios_reference
+DQ-03,UNIONBANK,2020-03-01 00:00:00,company_id,Orphan company_id in financial_ratios_reference — not present in companies.id; row rejected,CRITICAL,financial_ratios_reference
+DQ-03,UNIONBANK,2021-03-01 00:00:00,company_id,Orphan company_id in financial_ratios_reference — not present in companies.id; row rejected,CRITICAL,financial_ratios_reference
+DQ-03,UNIONBANK,2022-03-01 00:00:00,company_id,Orphan company_id in financial_ratios_reference — not present in companies.id; row rejected,CRITICAL,financial_ratios_reference
+DQ-03,UNIONBANK,2023-03-01 00:00:00,company_id,Orphan company_id in financial_ratios_reference — not present in companies.id; row rejected,CRITICAL,financial_ratios_reference
+DQ-03,UNIONBANK,2024-03-01 00:00:00,company_id,Orphan company_id in financial_ratios_reference — not present in companies.id; row rejected,CRITICAL,financial_ratios_reference
+DQ-02-EXT,ABB,2014-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ABB,2014-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ABB,2015-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ABB,2015-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ABB,2016-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ABB,2016-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ABB,2017-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ABB,2017-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ABB,2018-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ABB,2018-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ABB,2019-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ABB,2019-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ABB,2020-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ABB,2020-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ABB,2021-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ABB,2021-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ABB,2022-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ABB,2022-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ABB,2023-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ABB,2023-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ABB,2024-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ABB,2024-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ADANIPORTS,2013-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ADANIPORTS,2014-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ADANIPORTS,2015-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ADANIPORTS,2016-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ADANIPORTS,2017-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ADANIPORTS,2018-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ADANIPORTS,2019-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ADANIPORTS,2020-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ADANIPORTS,2021-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ADANIPORTS,2022-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ADANIPORTS,2023-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ADANIPORTS,2024-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ADANIPORTS,2013-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ADANIPORTS,2014-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ADANIPORTS,2015-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ADANIPORTS,2016-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ADANIPORTS,2017-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ADANIPORTS,2018-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ADANIPORTS,2019-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ADANIPORTS,2020-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ADANIPORTS,2021-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ADANIPORTS,2022-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ADANIPORTS,2023-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ADANIPORTS,2024-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ASIANPAINT,2013-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ASIANPAINT,2013-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ASIANPAINT,2014-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ASIANPAINT,2014-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ASIANPAINT,2015-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ASIANPAINT,2015-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ASIANPAINT,2016-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ASIANPAINT,2016-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ASIANPAINT,2017-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ASIANPAINT,2017-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ASIANPAINT,2018-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ASIANPAINT,2018-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ASIANPAINT,2019-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ASIANPAINT,2019-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ASIANPAINT,2020-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ASIANPAINT,2020-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ASIANPAINT,2021-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ASIANPAINT,2021-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ASIANPAINT,2022-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ASIANPAINT,2022-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ASIANPAINT,2023-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ASIANPAINT,2023-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ASIANPAINT,2024-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,ASIANPAINT,2024-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,BAJAJ-AUTO,2013-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,BAJAJ-AUTO,2013-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,BAJAJ-AUTO,2014-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,BAJAJ-AUTO,2014-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,BAJAJ-AUTO,2015-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,BAJAJ-AUTO,2015-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,BAJAJ-AUTO,2016-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,BAJAJ-AUTO,2016-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,BAJAJ-AUTO,2017-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,BAJAJ-AUTO,2017-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,BAJAJ-AUTO,2018-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,BAJAJ-AUTO,2018-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,BAJAJ-AUTO,2019-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,BAJAJ-AUTO,2019-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,BAJAJ-AUTO,2020-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,BAJAJ-AUTO,2020-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,BAJAJ-AUTO,2021-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,BAJAJ-AUTO,2021-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,BAJAJ-AUTO,2022-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,BAJAJ-AUTO,2022-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,BAJAJ-AUTO,2023-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,BAJAJ-AUTO,2023-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,BAJAJ-AUTO,2024-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,BAJAJ-AUTO,2024-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2013-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2013-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2013-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2013-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2013-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2014-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2014-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2014-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2014-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2014-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2015-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2015-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2015-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2015-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2015-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2016-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2016-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2016-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2016-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2016-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2017-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2017-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2017-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2017-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2017-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2018-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2018-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2018-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2018-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2018-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2019-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2019-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2019-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2019-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2019-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2020-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2020-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2020-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2020-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2020-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2021-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2021-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2021-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2021-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2021-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2022-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2022-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2022-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2022-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2022-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2023-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2023-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2023-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2023-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2023-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2024-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2024-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2024-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2024-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,PNB,2024-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,POWERGRID,2013-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,POWERGRID,2013-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,POWERGRID,2014-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,POWERGRID,2014-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,POWERGRID,2015-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,POWERGRID,2015-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,POWERGRID,2016-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,POWERGRID,2016-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,POWERGRID,2017-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,POWERGRID,2017-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,POWERGRID,2018-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,POWERGRID,2018-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,POWERGRID,2019-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,POWERGRID,2019-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,POWERGRID,2020-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,POWERGRID,2020-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,POWERGRID,2021-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,POWERGRID,2021-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,POWERGRID,2022-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,POWERGRID,2022-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,POWERGRID,2023-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,POWERGRID,2023-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,POWERGRID,2024-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,POWERGRID,2024-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,TECHM,2013-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,TECHM,2013-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,TECHM,2014-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,TECHM,2014-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,TECHM,2015-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,TECHM,2015-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,TECHM,2016-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,TECHM,2016-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,TECHM,2017-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,TECHM,2017-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,TECHM,2018-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,TECHM,2018-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,TECHM,2019-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,TECHM,2019-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,TECHM,2020-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,TECHM,2020-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,TECHM,2021-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,TECHM,2021-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,TECHM,2022-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,TECHM,2022-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,TECHM,2023-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,TECHM,2023-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,TECHM,2024-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference
+DQ-02-EXT,TECHM,2024-03,"['company_id', 'year']","Duplicate ['company_id', 'year'] in financial_ratios_reference (extended DQ-02 dedup); keeping last occurrence",WARNING,financial_ratios_reference

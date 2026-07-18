@@ -1,0 +1,47 @@
+# ── Source data spreadsheets — never commit these ───────────────────────
+# The 12 raw/supporting Excel files are the input to `make load`, not
+# code. Keep the repo to code + generated deliverables; get the source
+# files from wherever your team shares them (drive/slack/whatever you
+# used to hand off DATASETS.zip) and drop them in place locally.
+#
+# Scoped to these two folders specifically — NOT a blanket *.xlsx — so
+# later sprints' generated Excel deliverables (screener_output.xlsx,
+# peer_comparison.xlsx, valuation_summary.xlsx, cashflow_intelligence.xlsx)
+# don't get silently ignored too. Those are graded outputs, not source data.
+data/raw/*.xlsx
+data/supporting/*.xlsx
+
+# ── Environment / secrets ───────────────────────────────────────────────
+.env
+.env.*
+!.env.template
+
+# ── Python ───────────────────────────────────────────────────────────────
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# ── Test / lint / type-check artifacts ──────────────────────────────────
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+output/pytest_report.html
+htmlcov/
+.coverage
+
+# ── IDE / editor ─────────────────────────────────────────────────────────
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# ── OS ────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# NOTE: data/nifty100.db and output/*.csv (load_audit.csv,
+# validation_failures.csv) are intentionally NOT ignored — they're graded
+# Sprint 1 deliverables (D-01/D-02/D-03) per the project doc's checklist.
+# Say the word if you'd rather exclude those too and only reproduce them
+# via `make load` at grading/review time.
