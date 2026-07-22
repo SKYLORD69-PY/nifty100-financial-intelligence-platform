@@ -165,6 +165,64 @@ CREATE TABLE market_cap (
 
 -- Reference/validation table only — see design decision #2 above.
 -- Module 2 writes its own COMPUTED table named `financial_ratios`.
+CREATE TABLE financial_ratios (
+    company_id                         TEXT NOT NULL,
+    year                               TEXT NOT NULL,
+    net_profit_margin_pct              NUMERIC,
+    operating_profit_margin_pct        NUMERIC,
+    opm_source_diff_pct                NUMERIC,
+    opm_mismatch_flag                  INTEGER,
+    return_on_equity_pct               NUMERIC,
+    return_on_capital_employed_pct     NUMERIC,
+    roce_benchmark_flag                TEXT,
+    return_on_assets_pct               NUMERIC,
+    debt_to_equity                     NUMERIC,
+    high_leverage_flag                 INTEGER,
+    interest_coverage                  NUMERIC,
+    icr_label                          TEXT,
+    icr_warning_flag                   INTEGER,
+    net_debt_cr                        NUMERIC,
+    asset_turnover                     NUMERIC,
+    free_cash_flow_cr                  NUMERIC,
+    capex_cr                           NUMERIC,
+    capex_intensity_pct                NUMERIC,
+    capex_intensity_label              TEXT,
+    fcf_conversion_rate_pct            NUMERIC,
+    earnings_per_share                 NUMERIC,
+    book_value_per_share               NUMERIC,
+    dividend_payout_ratio_pct          NUMERIC,
+    total_debt_cr                      NUMERIC,
+    cash_from_operations_cr            NUMERIC,
+    revenue_cagr_3yr                   NUMERIC,
+    revenue_cagr_3yr_flag              TEXT,
+    revenue_cagr_5yr                   NUMERIC,
+    revenue_cagr_5yr_flag              TEXT,
+    revenue_cagr_10yr                  NUMERIC,
+    revenue_cagr_10yr_flag             TEXT,
+    pat_cagr_3yr                       NUMERIC,
+    pat_cagr_3yr_flag                  TEXT,
+    pat_cagr_5yr                       NUMERIC,
+    pat_cagr_5yr_flag                  TEXT,
+    pat_cagr_10yr                      NUMERIC,
+    pat_cagr_10yr_flag                 TEXT,
+    eps_cagr_3yr                       NUMERIC,
+    eps_cagr_3yr_flag                  TEXT,
+    eps_cagr_5yr                       NUMERIC,
+    eps_cagr_5yr_flag                  TEXT,
+    eps_cagr_10yr                      NUMERIC,
+    eps_cagr_10yr_flag                 TEXT,
+    cfo_quality_score                  NUMERIC,
+    cfo_quality_label                  TEXT,
+    cfo_sign                           TEXT,
+    cfi_sign                           TEXT,
+    cff_sign                           TEXT,
+    pattern_label                      TEXT,
+    composite_quality_score            NUMERIC,
+    bs_scale_anomaly_flag              INTEGER,
+    PRIMARY KEY (company_id, year),
+    FOREIGN KEY (company_id) REFERENCES companies(id)
+);
+
 CREATE TABLE financial_ratios_reference (
     source_row_id                    INTEGER,
     company_id                       TEXT NOT NULL,
@@ -202,6 +260,7 @@ CREATE INDEX idx_bs_company ON balancesheet(company_id);
 CREATE INDEX idx_cf_company ON cashflow(company_id);
 CREATE INDEX idx_sp_company ON stock_prices(company_id);
 CREATE INDEX idx_mc_company ON market_cap(company_id);
+CREATE INDEX idx_financial_ratios_company ON financial_ratios(company_id);
 CREATE INDEX idx_fr_company ON financial_ratios_reference(company_id);
 CREATE INDEX idx_pg_company ON peer_groups(company_id);
 CREATE INDEX idx_sectors_broad ON sectors(broad_sector);

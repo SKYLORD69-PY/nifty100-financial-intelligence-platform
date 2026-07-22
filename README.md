@@ -16,6 +16,7 @@ cp config/.env.template .env
 
 ```bash
 make load    # runs the ETL pipeline, writes data/nifty100.db + output/*.csv
+make ratios  # computes financial_ratios + output/capital_allocation.csv + edge-case log
 make test    # runs the pytest suite (46 tests)
 ```
 
@@ -53,7 +54,7 @@ docs/                project spec PDF, SETUP.md, sprints/ retro docs
 |---|---|
 | `make load` | ✅ working |
 | `make test` | ✅ working |
-| `make ratios` | Sprint 2 |
+| `make ratios` | ✅ working |
 | `make dashboard` | Sprint 4 |
 | `make report` | Sprint 5 |
 | `make api` | Sprint 6 |

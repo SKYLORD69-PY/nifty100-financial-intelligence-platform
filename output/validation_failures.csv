@@ -909,10 +909,10 @@ DQ-02,BAJAJ-AUTO,2023-03,"(company_id, year)",Duplicate annual record in cashflo
 DQ-02,BAJAJ-AUTO,2024-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
 DQ-09,TVSMOTOR,2022-03,net_cash_flow,net_cash_flow does not match CFO+CFI+CFF within Rs 10 Cr tolerance; recomputed from components,WARNING,cashflow
 DQ-16,JIOFIN,,profitandloss.year_coverage,Only 2 year(s) of profitandloss history (< 5yr minimum); excluded from CAGR if < 3yr,WARNING,profitandloss+balancesheet+cashflow
-DQ-16,JIOFIN,,balancesheet.year_coverage,Only 3 year(s) of balancesheet history (< 5yr minimum); excluded from CAGR if < 3yr,WARNING,profitandloss+balancesheet+cashflow
 DQ-16,SBIN,,balancesheet.year_coverage,Only 0 year(s) of balancesheet history (< 5yr minimum); excluded from CAGR if < 3yr,WARNING,profitandloss+balancesheet+cashflow
-DQ-16,JIOFIN,,cashflow.year_coverage,Only 2 year(s) of cashflow history (< 5yr minimum); excluded from CAGR if < 3yr,WARNING,profitandloss+balancesheet+cashflow
+DQ-16,JIOFIN,,balancesheet.year_coverage,Only 3 year(s) of balancesheet history (< 5yr minimum); excluded from CAGR if < 3yr,WARNING,profitandloss+balancesheet+cashflow
 DQ-16,ATGL,,cashflow.year_coverage,Only 0 year(s) of cashflow history (< 5yr minimum); excluded from CAGR if < 3yr,WARNING,profitandloss+balancesheet+cashflow
+DQ-16,JIOFIN,,cashflow.year_coverage,Only 2 year(s) of cashflow history (< 5yr minimum); excluded from CAGR if < 3yr,WARNING,profitandloss+balancesheet+cashflow
 DQ-03,WIPRO,,company_id,Orphan company_id in analysis — not present in companies.id; row rejected,CRITICAL,analysis
 DQ-03,WIPRO,,company_id,Orphan company_id in analysis — not present in companies.id; row rejected,CRITICAL,analysis
 DQ-03,WIPRO,,company_id,Orphan company_id in analysis — not present in companies.id; row rejected,CRITICAL,analysis

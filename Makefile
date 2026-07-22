@@ -1,15 +1,17 @@
 .PHONY: load ratios test report dashboard api clean
 
+VENV_PYTHON := ./.venv/bin/python
+PYTEST := ./.venv/bin/pytest
+
 # Sprint 1 — functional now
 load:
-	python3 src/etl/loader.py --data-dir data --db-path data/nifty100.db --output-dir output
+	$(VENV_PYTHON) src/etl/loader.py --data-dir data --db-path data/nifty100.db --output-dir output
 
 test:
-	pytest tests/ --html=output/pytest_report.html --self-contained-html -v
+	PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 $(PYTEST) -p metadata -p html tests/ --html=output/pytest_report.html --self-contained-html -v
 
-# Sprints 2-6 — stubbed until the corresponding module is built
 ratios:
-	@echo "Not implemented yet — lands in Sprint 2 (Module 2: Financial Ratio Engine)."
+	$(VENV_PYTHON) src/analytics/engine.py --db-path data/nifty100.db --output-dir output
 
 report:
 	@echo "Not implemented yet — lands in Sprint 5 (Module 8: PDF Report Generator)."
