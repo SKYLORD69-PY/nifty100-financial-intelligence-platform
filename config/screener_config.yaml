@@ -1,0 +1,164 @@
+# Nifty 100 Financial Intelligence Platform — Screener Configuration
+# Sprint 3, Day 15. Analyst-editable: add/adjust presets or filters here,
+# no code changes needed for a new threshold combination.
+#
+# Two filters beyond the ticket's named 15 were added because named
+# presets below need them and had no other column to use:
+#   - dividend_payout_max (Dividend Champion needs "Payout < 80%")
+#   - revenue_cagr_3yr_min (Turnaround Watch needs the 3yr window, only
+#     5yr was in the original 15 — the 3yr column already existed in
+#     financial_ratios from Sprint 2, so this was free to add)
+
+filters:
+  roe_min:
+    column: return_on_equity_pct
+    direction: min
+    label: "ROE (%)"
+  de_max:
+    column: debt_to_equity
+    direction: max
+    label: "D/E"
+    financials_carveout: true   # Financials sector companies skip this filter
+  fcf_min:
+    column: free_cash_flow_cr
+    direction: min
+    label: "FCF (Rs Cr)"
+  revenue_cagr_5yr_min:
+    column: revenue_cagr_5yr
+    direction: min
+    label: "Revenue CAGR 5yr (%)"
+  revenue_cagr_3yr_min:
+    column: revenue_cagr_3yr
+    direction: min
+    label: "Revenue CAGR 3yr (%)"
+  pat_cagr_5yr_min:
+    column: pat_cagr_5yr
+    direction: min
+    label: "PAT CAGR 5yr (%)"
+  opm_min:
+    column: operating_profit_margin_pct
+    direction: min
+    label: "OPM (%)"
+  pe_max:
+    column: pe_ratio
+    direction: max
+    label: "P/E"
+  pb_max:
+    column: pb_ratio
+    direction: max
+    label: "P/B"
+  dividend_yield_min:
+    column: dividend_yield_pct
+    direction: min
+    label: "Dividend Yield (%)"
+  dividend_payout_max:
+    column: dividend_payout_ratio_pct
+    direction: max
+    label: "Dividend Payout (%)"
+  icr_min:
+    column: interest_coverage
+    direction: min
+    label: "Interest Coverage"
+    debt_free_is_infinity: true   # icr_label == 'Debt Free' always passes an ICR-min filter
+  market_cap_min:
+    column: market_cap_crore
+    direction: min
+    label: "Market Cap (Rs Cr)"
+  net_profit_min:
+    column: net_profit
+    direction: min
+    label: "Net Profit (Rs Cr)"
+  eps_cagr_5yr_min:
+    column: eps_cagr_5yr
+    direction: min
+    label: "EPS CAGR 5yr (%)"
+  asset_turnover_min:
+    column: asset_turnover
+    direction: min
+    label: "Asset Turnover"
+  sales_min:
+    column: sales
+    direction: min
+    label: "Sales (Rs Cr)"
+
+presets:
+  quality_compounder:
+    name: "Quality Compounder"
+    filters:
+      roe_min: 15
+      de_max: 1.0
+      fcf_min: 0
+      revenue_cagr_5yr_min: 10
+
+  value_pick:
+    name: "Value Pick"
+    filters:
+      pe_max: 20
+      pb_max: 3.0
+      de_max: 2.0
+      dividend_yield_min: 1
+
+  growth_accelerator:
+    name: "Growth Accelerator"
+    filters:
+      pat_cagr_5yr_min: 20
+      revenue_cagr_5yr_min: 15
+      de_max: 2.0
+
+  dividend_champion:
+    name: "Dividend Champion"
+    filters:
+      dividend_yield_min: 2
+      dividend_payout_max: 80
+      fcf_min: 0
+
+  debt_free_blue_chip:
+    name: "Debt-Free Blue Chip"
+    filters:
+      de_max: 0.05     # "negligible" not literally 0 — see engine.py; the doc's own
+                        # glossary defines Debt-Free as "zero OR NEGLIGIBLE borrowings".
+                        # Literal D/E==0.000000 only matched 2 companies (below the
+                        # 5-company exit gate) since even near-debt-free companies
+                        # carry small lease liabilities etc. under current accounting.
+      roe_min: 12
+      sales_min: 5000
+
+  turnaround_watch:
+    name: "Turnaround Watch"
+    special: true       # needs YoY D/E trend, not a single-snapshot threshold — see engine.py
+    filters:
+      revenue_cagr_3yr_min: 10
+      fcf_positive_latest: true
+      de_declining_yoy: true
+
+composite_score:
+  # Sprint 3 refines Sprint 2's simpler composite_quality_score with this
+  # more detailed breakdown — matches the project doc's Section 25.1
+  # "Composite Score Weights" table, which is specifically the screener's
+  # ranking score (Section 13's simpler version is a general KPI, not
+  # screener-specific). The project doc's own version history anticipates
+  # this: "1.2 Post-Sprint 3 — Screener and scoring refinements after
+  # testing." financial_ratios.composite_quality_score is recomputed with
+  # this formula going forward; see SPRINT3_SUMMARY.md.
+  profitability:
+    weight: 0.35
+    components:
+      roe: 0.15
+      roce: 0.10
+      npm: 0.10
+  cash_quality:
+    weight: 0.30
+    components:
+      fcf_cagr_5yr: 0.15
+      cfo_pat_ratio: 0.10
+      fcf_positive_flag: 0.05
+  growth:
+    weight: 0.20
+    components:
+      revenue_cagr_5yr: 0.10
+      pat_cagr_5yr: 0.10
+  leverage:
+    weight: 0.15
+    components:
+      de_score: 0.10
+      icr_score: 0.05

@@ -226,6 +226,51 @@ def check_dq07_year_format(
 
 
 # ---------------------------------------------------------------------------
+# DQ-07-EXT Suspicious day-of-month — CRITICAL — reject rows discovered in
+# Sprint 2 while building the ratio engine: TCS's raw cashflow.xlsx contains
+# 12 rows dated 2026-03-13 through 2026-03-24 (sequential DAYS, not annual
+# fiscal year-ends). Every other datetime entry across all three time-series
+# tables has day-of-month == 1 (representing "first calendar day of the
+# fiscal period"), so day != 1 is a strong, cheap signal of corrupted/
+# placeholder rows rather than a genuine reporting date. Without this check
+# these 12 rows collapse under ordinary DQ-02 dedup into a single row that
+# LOOKS like a normal, valid 2026-03 entry but whose figures are garbage.
+# This must run on the RAW value before normalize_year() strips the day
+# component, since the post-normalisation string looks fine either way.
+# ---------------------------------------------------------------------------
+def check_dq07ext_suspicious_day_of_month(
+    df: pd.DataFrame, table_name: str, raw_year_col: str = "_raw_year"
+) -> tuple[pd.DataFrame, list[dict]]:
+    import datetime as _dt
+
+    import pandas as _pd
+
+    violations = []
+
+    def _is_suspicious(v):
+        if isinstance(v, (_pd.Timestamp, _dt.datetime, _dt.date)):
+            return v.day != 1
+        return False
+
+    bad_mask = df[raw_year_col].apply(_is_suspicious)
+    for _, row in df[bad_mask].iterrows():
+        violations.append(
+            _violation(
+                "DQ-07-EXT",
+                row.get("company_id"),
+                row.get(raw_year_col),
+                "year",
+                f"Suspected corrupted row in {table_name}: raw date "
+                f"{row.get(raw_year_col)} has day-of-month != 1, unlike every "
+                f"other entry in this dataset; rejected rather than silently "
+                f"normalised into a fake annual record",
+                "CRITICAL",
+            )
+        )
+    return df[~bad_mask].reset_index(drop=True), violations
+
+
+# ---------------------------------------------------------------------------
 # DQ-08 Ticker Format — CRITICAL — normalised silently by normalize_ticker();
 # rows where normalisation returned None (out-of-range length) are rejected here.
 # ---------------------------------------------------------------------------

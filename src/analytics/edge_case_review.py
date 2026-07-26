@@ -40,6 +40,10 @@ from pathlib import Path
 
 import pandas as pd
 
+# Resolved from __file__, not cwd — see loader.py for why this matters
+# (IDE "Run Python File" buttons don't always use the project root as cwd).
+PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
+
 # Companies whose balance_sheet figures look scaled inconsistently vs
 # their own P&L across their FULL history (sales/total_assets > 20x in
 # every or nearly every year) — see module docstring, finding #3.
@@ -126,7 +130,8 @@ def categorise(
 
 
 def run_edge_case_review(
-    db_path: str = "data/nifty100.db", output_dir: str = "output"
+    db_path: str = str(PROJECT_ROOT / "data" / "nifty100.db"),
+    output_dir: str = str(PROJECT_ROOT / "output"),
 ) -> str:
     output_dir = Path(output_dir)
     conn = sqlite3.connect(db_path)

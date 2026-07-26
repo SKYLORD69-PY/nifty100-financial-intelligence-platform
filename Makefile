@@ -1,17 +1,21 @@
-.PHONY: load ratios test report dashboard api clean
-
-VENV_PYTHON := ./.venv/bin/python
-PYTEST := ./.venv/bin/pytest
+.PHONY: load ratios screener test report dashboard api clean
 
 # Sprint 1 — functional now
 load:
-	$(VENV_PYTHON) src/etl/loader.py --data-dir data --db-path data/nifty100.db --output-dir output
+	python3 src/etl/loader.py --data-dir data --db-path data/nifty100.db --output-dir output
 
 test:
-	PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 $(PYTEST) -p metadata -p html tests/ --html=output/pytest_report.html --self-contained-html -v
+	pytest tests/ --html=output/pytest_report.html --self-contained-html -v
 
+# Sprint 2 — functional now
 ratios:
-	$(VENV_PYTHON) src/analytics/engine.py --db-path data/nifty100.db --output-dir output
+	python3 src/analytics/engine.py
+	python3 src/analytics/edge_case_review.py
+
+# Sprint 3 — functional now
+screener:
+	python3 src/screener/run_sprint3.py
+	@echo "peer_comparison.xlsx MEDIAN formulas will calculate automatically when opened in Excel/LibreOffice."
 
 report:
 	@echo "Not implemented yet — lands in Sprint 5 (Module 8: PDF Report Generator)."

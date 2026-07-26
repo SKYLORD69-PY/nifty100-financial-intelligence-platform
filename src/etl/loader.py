@@ -25,6 +25,12 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from etl import normaliser, validator  # noqa: E402
 
+# Resolved from __file__, not cwd — works whether this is run as
+# `python src/etl/loader.py` from the project root, `make load`, or
+# via an IDE's "Run Python File" button (which some setups execute
+# with cwd set to the file's own directory, not the project root).
+PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
+
 logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s [%(levelname)s] %(name)s: %(message)s",
@@ -112,11 +118,12 @@ def load_timeseries(
     df = _apply_year_normalisation(df)
 
     df, v_dq08 = validator.check_dq08_ticker_format(df, name)
+    df, v_dq07ext = validator.check_dq07ext_suspicious_day_of_month(df, name)
     df, v_dq07 = validator.check_dq07_year_format(df, name)
     df, v_dq03 = validator.check_dq03_fk_integrity(df, name, valid_ids)
     df, v_dq02 = validator.check_dq02_annual_pk_uniqueness(df, name)
 
-    result.extend_violations(v_dq08 + v_dq07 + v_dq03 + v_dq02, table=name)
+    result.extend_violations(v_dq08 + v_dq07ext + v_dq07 + v_dq03 + v_dq02, table=name)
 
     if name == "balancesheet":
         result.extend_violations(
@@ -210,9 +217,9 @@ def load_simple_child(
 
 
 def run_etl(
-    data_dir: str = "data",
-    db_path: str = "data/nifty100.db",
-    output_dir: str = "output",
+    data_dir: str = str(PROJECT_ROOT / "data"),
+    db_path: str = str(PROJECT_ROOT / "data" / "nifty100.db"),
+    output_dir: str = str(PROJECT_ROOT / "output"),
     skip_url_check: bool = True,
     url_sample_size: int = 25,
 ) -> LoadResult:
@@ -391,9 +398,9 @@ def run_etl(
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--data-dir", default="data")
-    parser.add_argument("--db-path", default="data/nifty100.db")
-    parser.add_argument("--output-dir", default="output")
+    parser.add_argument("--data-dir", default=str(PROJECT_ROOT / "data"))
+    parser.add_argument("--db-path", default=str(PROJECT_ROOT / "data" / "nifty100.db"))
+    parser.add_argument("--output-dir", default=str(PROJECT_ROOT / "output"))
     parser.add_argument("--skip-url-check", action="store_true", default=True)
     args = parser.parse_args()
 

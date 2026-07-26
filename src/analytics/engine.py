@@ -41,7 +41,6 @@ from __future__ import annotations
 
 import logging
 import sqlite3
-import argparse
 from pathlib import Path
 
 import numpy as np
@@ -50,7 +49,11 @@ import pandas as pd
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from analytics import cagr, cashflow_kpis as cfk, ratios  # noqa: E402
+from analytics import cagr, cashflow_kpis as cfk, ratios, scoring  # noqa: E402
+
+# Resolved from __file__, not cwd — see loader.py for why this matters
+# (IDE "Run Python File" buttons don't always use the project root as cwd).
+PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
 
 logging.basicConfig(
     level=logging.INFO, format="%(asctime)s [%(levelname)s] %(name)s: %(message)s"
@@ -58,69 +61,6 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 MIN_COHORT_SIZE = 5  # minimum non-null observations for cross-sectional scoring
-
-FINANCIAL_RATIOS_SCHEMA_SQL = """
-CREATE TABLE IF NOT EXISTS financial_ratios (
-    company_id                         TEXT NOT NULL,
-    year                               TEXT NOT NULL,
-    net_profit_margin_pct              NUMERIC,
-    operating_profit_margin_pct        NUMERIC,
-    opm_source_diff_pct                NUMERIC,
-    opm_mismatch_flag                  INTEGER,
-    return_on_equity_pct               NUMERIC,
-    return_on_capital_employed_pct     NUMERIC,
-    roce_benchmark_flag                TEXT,
-    return_on_assets_pct               NUMERIC,
-    debt_to_equity                     NUMERIC,
-    high_leverage_flag                 INTEGER,
-    interest_coverage                  NUMERIC,
-    icr_label                          TEXT,
-    icr_warning_flag                   INTEGER,
-    net_debt_cr                        NUMERIC,
-    asset_turnover                     NUMERIC,
-    free_cash_flow_cr                  NUMERIC,
-    capex_cr                           NUMERIC,
-    capex_intensity_pct                NUMERIC,
-    capex_intensity_label              TEXT,
-    fcf_conversion_rate_pct            NUMERIC,
-    earnings_per_share                 NUMERIC,
-    book_value_per_share               NUMERIC,
-    dividend_payout_ratio_pct          NUMERIC,
-    total_debt_cr                      NUMERIC,
-    cash_from_operations_cr            NUMERIC,
-    revenue_cagr_3yr                   NUMERIC,
-    revenue_cagr_3yr_flag              TEXT,
-    revenue_cagr_5yr                   NUMERIC,
-    revenue_cagr_5yr_flag              TEXT,
-    revenue_cagr_10yr                  NUMERIC,
-    revenue_cagr_10yr_flag             TEXT,
-    pat_cagr_3yr                       NUMERIC,
-    pat_cagr_3yr_flag                  TEXT,
-    pat_cagr_5yr                       NUMERIC,
-    pat_cagr_5yr_flag                  TEXT,
-    pat_cagr_10yr                      NUMERIC,
-    pat_cagr_10yr_flag                 TEXT,
-    eps_cagr_3yr                       NUMERIC,
-    eps_cagr_3yr_flag                  TEXT,
-    eps_cagr_5yr                       NUMERIC,
-    eps_cagr_5yr_flag                  TEXT,
-    eps_cagr_10yr                      NUMERIC,
-    eps_cagr_10yr_flag                 TEXT,
-    cfo_quality_score                  NUMERIC,
-    cfo_quality_label                  TEXT,
-    cfo_sign                           TEXT,
-    cfi_sign                           TEXT,
-    cff_sign                           TEXT,
-    pattern_label                      TEXT,
-    composite_quality_score            NUMERIC,
-    bs_scale_anomaly_flag              INTEGER,
-    PRIMARY KEY (company_id, year),
-    FOREIGN KEY (company_id) REFERENCES companies(id)
-);
-
-CREATE INDEX IF NOT EXISTS idx_financial_ratios_company
-    ON financial_ratios(company_id);
-"""
 
 
 def _v(row, col):
@@ -131,11 +71,6 @@ def _v(row, col):
     if isinstance(val, float) and pd.isna(val):
         return None
     return val
-
-
-def ensure_financial_ratios_table(conn: sqlite3.Connection) -> None:
-    """Create the computed ratios table when running against a fresh ETL DB."""
-    conn.executescript(FINANCIAL_RATIOS_SCHEMA_SQL)
 
 
 # ---------------------------------------------------------------------------
@@ -431,31 +366,19 @@ def compute_capital_allocation(
 # ---------------------------------------------------------------------------
 # Composite Quality Score — cross-sectional per year (Day 12 required column)
 # ---------------------------------------------------------------------------
-def _winsorised_score(series: pd.Series, higher_is_better: bool = True) -> pd.Series:
-    valid = series.dropna()
-    if len(valid) < MIN_COHORT_SIZE:
-        return pd.Series([np.nan] * len(series), index=series.index)
-    p10, p90 = valid.quantile(0.10), valid.quantile(0.90)
-    if p90 == p10:
-        return pd.Series(
-            [50.0 if pd.notna(v) else np.nan for v in series], index=series.index
-        )
-    clipped = series.clip(lower=p10, upper=p90)
-    scaled = (clipped - p10) / (p90 - p10) * 100
-    return scaled if higher_is_better else (100 - scaled)
-
-
 def compute_composite_quality_score(row_level: pd.DataFrame) -> pd.Series:
     df = row_level.copy()
     scores = pd.Series(np.nan, index=df.index)
     for year, grp in df.groupby("year"):
         idx = grp.index
-        roe_score = _winsorised_score(grp["return_on_equity_pct"])
-        fcf_score = _winsorised_score(
+        roe_score = scoring.winsorised_score(grp["return_on_equity_pct"])
+        fcf_score = scoring.winsorised_score(
             grp["fcf_conversion_rate_pct"]
         )  # see module docstring, decision #2
-        roce_score = _winsorised_score(grp["return_on_capital_employed_pct"])
-        de_score = _winsorised_score(grp["debt_to_equity"], higher_is_better=False)
+        roce_score = scoring.winsorised_score(grp["return_on_capital_employed_pct"])
+        de_score = scoring.winsorised_score(
+            grp["debt_to_equity"], higher_is_better=False
+        )
         composite = (
             0.30 * roe_score + 0.25 * fcf_score + 0.25 * roce_score + 0.20 * de_score
         )
@@ -467,7 +390,8 @@ def compute_composite_quality_score(row_level: pd.DataFrame) -> pd.Series:
 # Orchestration
 # ---------------------------------------------------------------------------
 def run_ratio_engine(
-    db_path: str = "data/nifty100.db", output_dir: str = "output"
+    db_path: str = str(PROJECT_ROOT / "data" / "nifty100.db"),
+    output_dir: str = str(PROJECT_ROOT / "output"),
 ) -> pd.DataFrame:
     output_dir = Path(output_dir)
     output_dir.mkdir(parents=True, exist_ok=True)
@@ -495,7 +419,7 @@ def run_ratio_engine(
     final = final.merge(capital_alloc, on=["company_id", "year"], how="left")
     final["composite_quality_score"] = compute_composite_quality_score(row_level).values
 
-    from analytics.edge_case_review import BS_SCALE_ANOMALY_IDS, run_edge_case_review
+    from analytics.edge_case_review import BS_SCALE_ANOMALY_IDS
 
     final["bs_scale_anomaly_flag"] = (
         final["company_id"].isin(BS_SCALE_ANOMALY_IDS).astype(int)
@@ -511,7 +435,6 @@ def run_ratio_engine(
         len(final.columns),
     )
     conn = sqlite3.connect(db_path)
-    ensure_financial_ratios_table(conn)
     conn.execute("DELETE FROM financial_ratios")
     final.to_sql("financial_ratios", conn, if_exists="append", index=False)
     conn.commit()
@@ -529,15 +452,9 @@ def run_ratio_engine(
         "Capital allocation pattern distribution:\n%s",
         capital_alloc["pattern_label"].value_counts().to_string(),
     )
-    run_edge_case_review(db_path=db_path, output_dir=str(output_dir))
-    logger.info("Wrote %s", output_dir / "ratio_edge_cases.log")
 
     return final
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--db-path", default="data/nifty100.db")
-    parser.add_argument("--output-dir", default="output")
-    args = parser.parse_args()
-    run_ratio_engine(db_path=args.db_path, output_dir=args.output_dir)
+    run_ratio_engine()

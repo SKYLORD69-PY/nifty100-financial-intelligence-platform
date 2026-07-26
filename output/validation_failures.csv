@@ -753,6 +753,18 @@ DQ-02,TECHM,2023-03,"(company_id, year)",Duplicate annual record in balancesheet
 DQ-02,TECHM,2024-03,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
 DQ-02,TECHM,2024-09,"(company_id, year)",Duplicate annual record in balancesheet; keeping last occurrence,CRITICAL,balancesheet
 DQ-15,,,total_assets/total_liabilities,1140 of 1140 rows balance exactly (informational only),INFO,balancesheet
+DQ-07-EXT,TCS,2026-03-13 00:00:00,year,"Suspected corrupted row in cashflow: raw date 2026-03-13 00:00:00 has day-of-month != 1, unlike every other entry in this dataset; rejected rather than silently normalised into a fake annual record",CRITICAL,cashflow
+DQ-07-EXT,TCS,2026-03-14 00:00:00,year,"Suspected corrupted row in cashflow: raw date 2026-03-14 00:00:00 has day-of-month != 1, unlike every other entry in this dataset; rejected rather than silently normalised into a fake annual record",CRITICAL,cashflow
+DQ-07-EXT,TCS,2026-03-15 00:00:00,year,"Suspected corrupted row in cashflow: raw date 2026-03-15 00:00:00 has day-of-month != 1, unlike every other entry in this dataset; rejected rather than silently normalised into a fake annual record",CRITICAL,cashflow
+DQ-07-EXT,TCS,2026-03-16 00:00:00,year,"Suspected corrupted row in cashflow: raw date 2026-03-16 00:00:00 has day-of-month != 1, unlike every other entry in this dataset; rejected rather than silently normalised into a fake annual record",CRITICAL,cashflow
+DQ-07-EXT,TCS,2026-03-17 00:00:00,year,"Suspected corrupted row in cashflow: raw date 2026-03-17 00:00:00 has day-of-month != 1, unlike every other entry in this dataset; rejected rather than silently normalised into a fake annual record",CRITICAL,cashflow
+DQ-07-EXT,TCS,2026-03-18 00:00:00,year,"Suspected corrupted row in cashflow: raw date 2026-03-18 00:00:00 has day-of-month != 1, unlike every other entry in this dataset; rejected rather than silently normalised into a fake annual record",CRITICAL,cashflow
+DQ-07-EXT,TCS,2026-03-19 00:00:00,year,"Suspected corrupted row in cashflow: raw date 2026-03-19 00:00:00 has day-of-month != 1, unlike every other entry in this dataset; rejected rather than silently normalised into a fake annual record",CRITICAL,cashflow
+DQ-07-EXT,TCS,2026-03-20 00:00:00,year,"Suspected corrupted row in cashflow: raw date 2026-03-20 00:00:00 has day-of-month != 1, unlike every other entry in this dataset; rejected rather than silently normalised into a fake annual record",CRITICAL,cashflow
+DQ-07-EXT,TCS,2026-03-21 00:00:00,year,"Suspected corrupted row in cashflow: raw date 2026-03-21 00:00:00 has day-of-month != 1, unlike every other entry in this dataset; rejected rather than silently normalised into a fake annual record",CRITICAL,cashflow
+DQ-07-EXT,TCS,2026-03-22 00:00:00,year,"Suspected corrupted row in cashflow: raw date 2026-03-22 00:00:00 has day-of-month != 1, unlike every other entry in this dataset; rejected rather than silently normalised into a fake annual record",CRITICAL,cashflow
+DQ-07-EXT,TCS,2026-03-23 00:00:00,year,"Suspected corrupted row in cashflow: raw date 2026-03-23 00:00:00 has day-of-month != 1, unlike every other entry in this dataset; rejected rather than silently normalised into a fake annual record",CRITICAL,cashflow
+DQ-07-EXT,TCS,2026-03-24 00:00:00,year,"Suspected corrupted row in cashflow: raw date 2026-03-24 00:00:00 has day-of-month != 1, unlike every other entry in this dataset; rejected rather than silently normalised into a fake annual record",CRITICAL,cashflow
 DQ-03,AGTL,2018-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
 DQ-03,AGTL,2019-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
 DQ-03,AGTL,2020-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
@@ -849,18 +861,6 @@ DQ-03,ZYDUSLIFE,2021-03,company_id,Orphan company_id in cashflow — not present
 DQ-03,ZYDUSLIFE,2022-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
 DQ-03,ZYDUSLIFE,2023-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
 DQ-03,ZYDUSLIFE,2024-03,company_id,Orphan company_id in cashflow — not present in companies.id; row rejected,CRITICAL,cashflow
-DQ-02,TCS,2026-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
-DQ-02,TCS,2026-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
-DQ-02,TCS,2026-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
-DQ-02,TCS,2026-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
-DQ-02,TCS,2026-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
-DQ-02,TCS,2026-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
-DQ-02,TCS,2026-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
-DQ-02,TCS,2026-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
-DQ-02,TCS,2026-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
-DQ-02,TCS,2026-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
-DQ-02,TCS,2026-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
-DQ-02,TCS,2026-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
 DQ-02,ABB,2014-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
 DQ-02,ABB,2015-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
 DQ-02,ABB,2016-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
@@ -909,10 +909,10 @@ DQ-02,BAJAJ-AUTO,2023-03,"(company_id, year)",Duplicate annual record in cashflo
 DQ-02,BAJAJ-AUTO,2024-03,"(company_id, year)",Duplicate annual record in cashflow; keeping last occurrence,CRITICAL,cashflow
 DQ-09,TVSMOTOR,2022-03,net_cash_flow,net_cash_flow does not match CFO+CFI+CFF within Rs 10 Cr tolerance; recomputed from components,WARNING,cashflow
 DQ-16,JIOFIN,,profitandloss.year_coverage,Only 2 year(s) of profitandloss history (< 5yr minimum); excluded from CAGR if < 3yr,WARNING,profitandloss+balancesheet+cashflow
-DQ-16,SBIN,,balancesheet.year_coverage,Only 0 year(s) of balancesheet history (< 5yr minimum); excluded from CAGR if < 3yr,WARNING,profitandloss+balancesheet+cashflow
 DQ-16,JIOFIN,,balancesheet.year_coverage,Only 3 year(s) of balancesheet history (< 5yr minimum); excluded from CAGR if < 3yr,WARNING,profitandloss+balancesheet+cashflow
-DQ-16,ATGL,,cashflow.year_coverage,Only 0 year(s) of cashflow history (< 5yr minimum); excluded from CAGR if < 3yr,WARNING,profitandloss+balancesheet+cashflow
+DQ-16,SBIN,,balancesheet.year_coverage,Only 0 year(s) of balancesheet history (< 5yr minimum); excluded from CAGR if < 3yr,WARNING,profitandloss+balancesheet+cashflow
 DQ-16,JIOFIN,,cashflow.year_coverage,Only 2 year(s) of cashflow history (< 5yr minimum); excluded from CAGR if < 3yr,WARNING,profitandloss+balancesheet+cashflow
+DQ-16,ATGL,,cashflow.year_coverage,Only 0 year(s) of cashflow history (< 5yr minimum); excluded from CAGR if < 3yr,WARNING,profitandloss+balancesheet+cashflow
 DQ-03,WIPRO,,company_id,Orphan company_id in analysis — not present in companies.id; row rejected,CRITICAL,analysis
 DQ-03,WIPRO,,company_id,Orphan company_id in analysis — not present in companies.id; row rejected,CRITICAL,analysis
 DQ-03,WIPRO,,company_id,Orphan company_id in analysis — not present in companies.id; row rejected,CRITICAL,analysis

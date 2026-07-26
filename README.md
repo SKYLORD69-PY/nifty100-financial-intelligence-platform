@@ -2,7 +2,7 @@
 
 Data analytics platform covering 92 Nifty 100 companies — ETL → SQLite → KPI engine → screener/scoring → dashboard → reports → API. Built sprint-by-sprint; this README grows with each sprint.
 
-**Status: Sprint 1 (Data Foundation & ETL) complete.** See `docs/sprints/SPRINT1_SUMMARY.md` for exit-criteria results and design decisions, and `docs/SETUP.md` for how to get this into a GitHub repo and where each sprint's files go.
+**Status: Sprint 3 (Screener & Peer Comparison) complete.** See `docs/sprints/` for exit-criteria results and design decisions per sprint, and `docs/SETUP.md` for how to get this into a GitHub repo and where each sprint's files go.
 
 ## Setup
 
@@ -16,8 +16,13 @@ cp config/.env.template .env
 
 ```bash
 make load    # runs the ETL pipeline, writes data/nifty100.db + output/*.csv
-make ratios  # computes financial_ratios + output/capital_allocation.csv + edge-case log
-make test    # runs the pytest suite (46 tests)
+make test    # runs the pytest suite (103 tests)
+```
+
+## Sprint 3 — screener + peer comparison
+
+```bash
+make screener  # composite scores, 6 presets, screener_output.xlsx, peer_comparison.xlsx, 91 radar charts
 ```
 
 Explore the loaded data:
@@ -31,21 +36,28 @@ sqlite3 data/nifty100.db < notebooks/exploratory_queries.sql
 ```
 data/raw/            7 core Excel files (read-only source)
 data/supporting/     5 supplementary Excel files (read-only source)
-data/nifty100.db     SQLite database — 12 tables (see db/schema.sql)
+data/nifty100.db     SQLite database — 14 tables (see db/schema.sql)
 src/etl/             normaliser.py, validator.py, loader.py            [Sprint 1]
-src/analytics/       ratios, cagr, screener, peer, clustering          [Sprint 2-6, scaffolded]
+src/analytics/       ratios.py, cagr.py, cashflow_kpis.py, engine.py,
+                      edge_case_review.py, universe.py, scoring.py,
+                      peer.py, peer_excel_export.py, radar_charts.py   [Sprint 2-3]
+src/screener/        engine.py, excel_export.py, run_sprint3.py        [Sprint 3]
 src/nlp/             analysis.xlsx parser, pros/cons generator         [Sprint 5, scaffolded]
 src/dashboard/       Streamlit app                                     [Sprint 4, scaffolded]
 src/api/             FastAPI server                                    [Sprint 6, scaffolded]
 src/reports/         PDF report generators                             [Sprint 5, scaffolded]
 db/schema.sql        table definitions, PK/FK constraints, indexes
 tests/etl/           unit tests for normaliser                         [Sprint 1]
-tests/kpi/ api/ dq/  scaffolded, filled in as each sprint lands
+tests/kpi/           unit tests for ratios/cagr/cashflow_kpis          [Sprint 2]
+tests/dq/            unit tests for all 17 DQ rules                    [Sprint 3]
+tests/api/           scaffolded, filled in when Sprint 6 lands
 notebooks/           exploratory_queries.sql
-output/              load_audit.csv, validation_failures.csv
-reports/             tearsheets/, sector/, portfolio/, radar_charts/   [Sprint 5, scaffolded]
-config/              .env.template
-docs/                project spec PDF, SETUP.md, sprints/ retro docs
+output/              load_audit.csv, validation_failures.csv, capital_allocation.csv,
+                      ratio_edge_cases.log, screener_output.xlsx, peer_comparison.xlsx
+reports/radar_charts/ 91 company radar chart PNGs                      [Sprint 3]
+reports/              tearsheets/, sector/, portfolio/                 [Sprint 5, scaffolded]
+config/               .env.template, screener_config.yaml
+docs/                 project spec PDF, SETUP.md, sprints/ retro docs
 ```
 
 ## Makefile targets
@@ -53,8 +65,9 @@ docs/                project spec PDF, SETUP.md, sprints/ retro docs
 | Target | Status |
 |---|---|
 | `make load` | ✅ working |
-| `make test` | ✅ working |
 | `make ratios` | ✅ working |
+| `make screener` | ✅ working |
+| `make test` | ✅ working |
 | `make dashboard` | Sprint 4 |
 | `make report` | Sprint 5 |
 | `make api` | Sprint 6 |
